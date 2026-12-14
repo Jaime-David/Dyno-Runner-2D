@@ -1,6 +1,6 @@
 # Equipo Jaime-David · Dinosaur Runner 2D
 
-Acuerdo de trabajo (R1): (pega aquí el enlace al documento del equipo)
+Acuerdo de trabajo (R1): (https://docs.google.com/document/d/1tJPF5PpRwKLVTpGG6PobaMBYBXKEv0dz/edit)
 
 Versión de Unity del equipo: (escribe la versión exacta)
 
